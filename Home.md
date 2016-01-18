@@ -1,3 +1,3 @@
-Welcome to the go-commons-pool wiki!
+Go Commons Pool wiki!
 
-[FAQ]
+[[FAQ]]
